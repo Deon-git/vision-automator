@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Debug files
+debug_*.png
+debug_*.jpg
+wx_*.png
+check_result.txt
+*.log
+
+# Screenshots (user's own)
+*.png
+!examples/templates/*.png
+!examples/**/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+.claude/
+WORKPLAN.md
+SKILL.md
+backup/

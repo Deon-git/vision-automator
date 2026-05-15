@@ -1,0 +1,19 @@
+# Vision automation dependencies
+# Use pre-built wheels only, avoid compiling from source
+opencv-python==4.6.0.66
+numpy==1.26.4
+mss>=9.0.0
+pynput>=1.7.0
+pygetwindow>=0.0.9
+paddleocr==2.7.0.0
+paddlepaddle==2.6.2
+Pillow>=10.0.0
+pywin32>=306; sys_platform == 'win32'
+pymupdf<1.21.0  # PaddleOCR 2.7 requires this
+
+# Optional: Cross-platform support (macOS)
+pyobjc>=9.0; sys_platform == 'darwin'
+
+# Note: Linux requires xdotool system package:
+#   Debian/Ubuntu: sudo apt-get install xdotool
+#   Fedora: sudo dnf install xdotool
